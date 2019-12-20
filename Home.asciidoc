@@ -1,5 +1,5 @@
 Mitafozor Страница разработчика
 ================================
 
-* [User stories]{todo}
-* [Story boards]{todo}
+* [User stories](todo)
+* [Story boards](todo)
